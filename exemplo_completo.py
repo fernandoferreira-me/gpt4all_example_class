@@ -1,6 +1,6 @@
 from openai import OpenAI
 
-MODEL_NAME = "Phi-3 Mini Instruct"
+MODEL_NAME = "Llama 3 8B Instruct"
 
 
 client = OpenAI(
